@@ -177,8 +177,8 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 
 ## OUTPUT!
-[alt text](<Screenshot 2026-12-04 213156.png>)
 
+![alt text](<Screenshot 2026-12-04 213156.png>)
 
 
 ## RESULT
